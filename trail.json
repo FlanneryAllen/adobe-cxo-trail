@@ -1,0 +1,148 @@
+{
+  "id": "adobe-cxo-thought-leadership-julie-allen-case",
+  "title": "Julie Allen's Strategic Fit for Adobe CXO Thought Leadership Principal Content Strategist Role",
+  "summary": "**The match.** Julie Allen brings AI-native thought leadership experience that maps precisely to Adobe's need for someone who can define CX transformation narratives at enterprise scale.\n\n**The evidence.** Five patents in AI/storytelling innovation, proven research-to-POV pipeline through Cisco's AI Readiness Index, and direct executive stakeholder management in global technology narratives position her to own Adobe's thought leadership agenda from day one.\n\n**The edge.** She's already doing the job: translating emerging AI trends into defensible executive storylines, building content strategy frameworks that scale across enterprise marketing orgs, and defining new categories before the market catches up.",
+  "purpose": "informative",
+  "kind": "strategic-case",
+  "authoredAt": {
+    "sha": "adobe-cxo-role-2026",
+    "ref": "hiring-case"
+  },
+  "markers": [
+    {
+      "id": "strategic-positioning",
+      "label": "AI Thought Leadership Strategist",
+      "description": "Adobe needs someone who can define their POV on AI-forward customer experiences across marketing, technology, and creative domains. Julie's professional positioning is **AI Thought Leadership Strategist and Narrative Innovator** with five patents—she doesn't just write about emerging tech, she invents frameworks that become industry reference points. Her Cisco AI messaging leadership established enterprise narratives that influenced how Fortune 500 CMOs and CTOs talk about AI transformation. This is not content strategy as editorial; this is strategy as market-making."
+    },
+    {
+      "id": "research-to-pov-pipeline",
+      "label": "Research → Insight → POV execution",
+      "description": "The role requires translating research and market shifts into compelling thought leadership. Julie built and executed the **AI Readiness Index** at Cisco—a proprietary research program that became a flagship thought leadership vehicle. She didn't just package research; she designed the research questions, translated findings into executive POV, and created the narrative framework that gave Cisco a defensible position in the AI infrastructure conversation. The Index demonstrates the full pipeline Adobe needs: research design, insight extraction, POV development, and multi-format content packaging."
+    },
+    {
+      "id": "executive-stakeholder-fluency",
+      "label": "Executive communications and C-suite collaboration",
+      "description": "Adobe's role requires \"direct engagement with senior marketing team members\" and the ability to \"operate with a high degree of independence and good judgment.\" Julie's **executive communications experience** at Cisco included writing for and with C-suite leaders, translating their vision into market-facing thought leadership while maintaining executive voice authenticity. She's fluent in the stakeholder choreography required: knowing when to lead with POV, when to synthesize executive insight, and how to manage the review cycles that come with senior-level content without losing narrative momentum."
+    },
+    {
+      "id": "innovation-through-patents",
+      "label": "Category definition via intellectual property",
+      "description": "Adobe wants someone who can \"identify emerging trends and whitespace opportunities.\" Julie holds **five patents** in AI-assisted storytelling, content intelligence, and narrative systems—evidence that she doesn't just observe trends, she defines new categories before the market recognizes them. Patents represent a level of intellectual rigor and novelty that goes beyond typical thought leadership: they're defensible, prior-art-cleared innovations that establish ownership of new conceptual territory. This IP portfolio signals someone who thinks in frameworks, not just narratives."
+    },
+    {
+      "id": "content-strategy-at-scale",
+      "label": "Enterprise content frameworks and systematic thinking",
+      "description": "The role needs experience \"working with research, data, creative teams, and external partners to develop insightful content\" and \"contributing to enterprise thought leadership within global marketing organizations.\" Julie built the **Customer Storytelling Lab** at Cisco and developed **Story Signal**, both systematic approaches to content strategy that scaled across a global marketing org. These weren't one-off campaigns; they were **reusable frameworks** that enabled other teams to execute thought leadership with consistency and strategic alignment—exactly the kind of program integration and planning Adobe's role description emphasizes."
+    },
+    {
+      "id": "ai-native-content-strategy",
+      "label": "AI in content strategy with editorial judgment",
+      "description": "Adobe explicitly wants \"experience incorporating AI into content strategy and thought leadership development, paired with strong editorial judgment to assess quality, originality, and distinctiveness in an AI era.\" Julie's patents are literally **AI-assisted narrative systems**. She's not learning to use AI in content strategy; she's been inventing the tools and frameworks for it. Her work demonstrates the balance Adobe needs: leveraging AI for insight, scale, and efficiency while maintaining the editorial judgment that separates thought leadership from AI-generated commodity content."
+    },
+    {
+      "id": "enterprise-transformation-narratives",
+      "label": "CX and technology transformation storytelling",
+      "description": "Adobe's core need is clear POV on \"customer experience, AI, creative technologies and enterprise transformation.\" Julie's Cisco AI messaging work positioned enterprise AI infrastructure—the backbone of CX transformation—and her **Customer Storytelling Lab** was explicitly about modernizing how enterprises tell their own transformation stories. She's fluent in the intersection of marketing tech, creative workflows, and data-driven customer experience because she's been translating those narratives for enterprise buyers and practitioners for years. She speaks the language Adobe needs to lead with."
+    }
+  ],
+  "views": [
+    {
+      "kind": "sequence",
+      "markers": [
+        {
+          "markerId": "strategic-positioning",
+          "name": "adobe.requirement.narrative-leadership",
+          "participant": "adobe-requirement"
+        },
+        {
+          "markerId": "research-to-pov-pipeline",
+          "name": "julie.capability.research-to-pov",
+          "participant": "julie-capability"
+        },
+        {
+          "markerId": "executive-stakeholder-fluency",
+          "name": "julie.capability.executive-comms",
+          "participant": "julie-capability"
+        },
+        {
+          "markerId": "innovation-through-patents",
+          "name": "evidence.proof.five-patents",
+          "participant": "evidence-proof"
+        },
+        {
+          "markerId": "content-strategy-at-scale",
+          "name": "julie.capability.systematic-frameworks",
+          "participant": "julie-capability"
+        },
+        {
+          "markerId": "ai-native-content-strategy",
+          "name": "evidence.proof.ai-patents",
+          "participant": "evidence-proof"
+        },
+        {
+          "markerId": "enterprise-transformation-narratives",
+          "name": "julie.capability.cx-transformation",
+          "participant": "julie-capability"
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "fromEvent": "strategic-positioning",
+          "toEvent": "research-to-pov-pipeline",
+          "label": "demonstrates via"
+        },
+        {
+          "id": "e2",
+          "fromEvent": "research-to-pov-pipeline",
+          "toEvent": "executive-stakeholder-fluency",
+          "label": "enables"
+        },
+        {
+          "id": "e3",
+          "fromEvent": "executive-stakeholder-fluency",
+          "toEvent": "innovation-through-patents",
+          "label": "proven by"
+        },
+        {
+          "id": "e4",
+          "fromEvent": "innovation-through-patents",
+          "toEvent": "content-strategy-at-scale",
+          "label": "scales through"
+        },
+        {
+          "id": "e5",
+          "fromEvent": "content-strategy-at-scale",
+          "toEvent": "ai-native-content-strategy",
+          "label": "powered by"
+        },
+        {
+          "id": "e6",
+          "fromEvent": "ai-native-content-strategy",
+          "toEvent": "enterprise-transformation-narratives",
+          "label": "applied to"
+        }
+      ],
+      "layout": {
+        "laneOrder": ["adobe-requirement", "julie-capability", "evidence-proof"]
+      },
+      "actors": [
+        {
+          "name": "adobe-requirement",
+          "label": "Adobe Needs"
+        },
+        {
+          "name": "julie-capability",
+          "label": "Julie Brings"
+        },
+        {
+          "name": "evidence-proof",
+          "label": "Evidence"
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-06-10T12:00:00.000Z",
+  "updatedAt": "2026-06-10T12:00:00.000Z",
+  "repositoryPath": "/Users/julieallen/Desktop"
+}
