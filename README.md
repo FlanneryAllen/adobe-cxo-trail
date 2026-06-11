@@ -37,7 +37,20 @@ The trail walks through seven interconnected proof points:
 
 ## How to View This Trail
 
-### Option 1: Principal Desktop App (Recommended)
+### Option 1: Web Browser (Easiest to Share) ⭐
+**View the interactive HTML version:**
+- **Live Site:** [http://flanneryallen.com/adobe-cxo-trail/](http://flanneryallen.com/adobe-cxo-trail/)
+- **GitHub Pages:** [https://flanneryallen.github.io/adobe-cxo-trail/](https://flanneryallen.github.io/adobe-cxo-trail/)
+
+No installation required. Perfect for sharing with Adobe's hiring team.
+
+### Option 2: GitHub Repository
+**View the source and raw data:**
+- **Repository:** [https://github.com/FlanneryAllen/adobe-cxo-trail](https://github.com/FlanneryAllen/adobe-cxo-trail)
+- Shows technical savvy and version control
+- Demonstrates innovation in application materials
+
+### Option 3: Principal Desktop App
 If you have [Principal](https://principal.ai) installed:
 
 ```bash
@@ -45,11 +58,8 @@ If you have [Principal](https://principal.ai) installed:
 npx -y @principal-ai/principal-view-cli@latest trail trail.json
 ```
 
-### Option 2: Read the JSON
+### Option 4: Read the JSON
 The trail is a structured JSON document. You can read `trail.json` directly to see the full strategic argument, marker descriptions, and evidence mapping.
-
-### Option 3: Principal Web (if published)
-Once published to Principal's web platform, the trail will be shareable via a direct link.
 
 ## About the Role
 
